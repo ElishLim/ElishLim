@@ -30,5 +30,5 @@ New Era University
 
 ## 📫 You May Reach Me At
 
-- **LinkedIn:** [My LinkedIn Profile](www.linkedin.com/in/elisha-anne-lim-83647a456)
-- **Email:** [My Email](mailto:25elishalim@gmail.com)
+- **LinkedIn:** [www.linkedin.com/in/elisha-anne-lim-83647a456](www.linkedin.com/in/elisha-anne-lim-83647a456)
+- **Email:** [25elishalim@gmai.com](mailto:25elishalim@gmail.com)
