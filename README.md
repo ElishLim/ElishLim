@@ -1,16 +1,34 @@
-## Hi there 👋
 
-<!--
-**ElishLim/ElishLim** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Elisha Anne L. Lim! 👋
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am a BS Information Technology student with an interest in programming, database management, web development, and graphic design. As a digital artist and illustrator, I enjoy combining creativity and technology to create functional and visually appealing projects.
+
+My journey in technology started when I pursued the BS Information Technology program at New Era University. I am passionate about learning new skills, solving problems, and improving my knowledge in the IT field.
+
+## 🎓 Education
+
+**Bachelor of Science in Information Technology**  
+New Era University  
+2025 - Present
+
+## 📜 Certifications
+
+- [Oracle Cloud Infrastructure 2023 AI Certified Foundations Associate](https://catalog-education.oracle.com/ords/certview/sharebadge?id=CC01C8BB560C7FC1553FCE9144864CAB8D02D07849D651E01B01A35DF8D52BD0)
+- [Oracle Cloud Data Management 2023 Certified Foundations Associate](https://catalog-education.oracle.com/pls/certview/sharebadge?id=B9333B8E839557F456D15E7518B82C0580A0F293F94C4BF37A4ECA396D8B34C7)
+- [Oracle Cloud Infrastructure 2023 Certified Foundations Associate](CERTIFICATE_LINK_3)
+- [SQL and Relational Databases 101](https://courses.cognitiveclass.ai/certificates/e97d27042b164684ab54826bdeb624ab#)
+
+## 💻 Skill Sets
+
+- **Programming:** Java, JavaScript, PHP
+- **Web Development:** HTML, CSS
+- **Databases:** IBM DB2 Cloud, SQL
+- **Tools:** Visual Studio Code, GitHub, Lucidchart, Eclipse, Jaspersoft Studio
+- **Creative Skills:** Graphic Design, Digital Illustration, UI Design
+
+## 📫 You May Reach Me At
+
+- **LinkedIn:** [My LinkedIn Profile](www.linkedin.com/in/elisha-anne-lim-83647a456)
+- **Email:** [My Email](mailto:25elishalim@gmail.com)
